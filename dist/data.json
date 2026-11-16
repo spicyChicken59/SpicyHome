@@ -68908,10 +68908,10 @@
   "city_context": {
     "afdc_status": "Key not configured; no public charging dataset fetched.",
     "cta": {
-      "updated_at": "2026-11-09T22:44:18.649015Z",
+      "updated_at": "2026-11-16T22:33:52.634694Z",
       "source": "https://data.cityofchicago.org/resource/8pix-ypme.json?$limit=1000"
     },
-    "last_attempt_at": "2026-11-09T22:44:18.649015Z",
+    "last_attempt_at": "2026-11-16T22:33:52.634694Z",
     "errors": []
   },
   "search_area": {
